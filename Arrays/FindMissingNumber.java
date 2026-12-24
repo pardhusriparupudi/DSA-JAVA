@@ -6,7 +6,6 @@ public class FindMissingNumber {
         int n=s.nextInt();
         int[] a=new int[n];
         for(int i=0;i<n;i++) a[i]=s.nextInt();
-        Arrays.sort(a);
         int sum1=(n*(n+1))/2;
         int sum2=0;
         for(int i=0;i<n;i++){
