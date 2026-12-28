@@ -1,6 +1,6 @@
 package Arrays;
 import java.util.*;
-public class GeneratePascalTriangle {
+public class PascalTriangle3 {
   public static void main(String[] args){
     Scanner s=new Scanner(System.in);
     int n=s.nextInt();
