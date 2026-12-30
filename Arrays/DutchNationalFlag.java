@@ -24,5 +24,6 @@ public class DutchNationalFlag {
             }
         }
         for(int num:a) System.out.print(num+" ");
+        s.close();
     }
 }
